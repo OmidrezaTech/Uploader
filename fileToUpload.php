@@ -45,7 +45,7 @@ if(isset($_POST["folderName"]) && isset($_FILES["files"])) {
             $file_result['message'] = "خطای عمومی فایل.";
         } elseif (file_exists($target_file)) {
             $file_result['message'] = "فایل تکراری است.";
-        } elseif ($_FILES["files"]["size"][$i] > 500000000) {
+        } elseif ($_FILES["files"]["size"][$i] > 5000000000) {
             $file_result['message'] = "حجم فایل زیاد است.";
         } else {
             $allowed_types = array("jpg", "png", "jpeg", "gif", "pdf", "docx", "doc", "zip", "rar", "txt");
